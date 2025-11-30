@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reality Software - Next-Level Tools</title>
+    <meta name="description" content="Reality Software - professional tools and loaders." />
+
+    <!-- Embedded styles so this single file is a complete source you can drop on a server -->
+    <style>
+        :root{
+            --bg: #070708;
+            --card: #0f1113;
+            --muted: #9aa2ad;
+            --accent: #3aa76a;
+            --glass: rgba(255,255,255,0.03);
+            --radius: 12px;
+            font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+        }
+        *{box-sizing:border-box}
+        body{margin:0;background:var(--bg);color:#e6eef6;line-height:1.45}
+        .container{max-width:1100px;margin:0 auto;padding:28px}
+
+        /* Header */
+        .header{border-bottom:1px solid rgba(255,255,255,0.03);backdrop-filter: blur(6px);}
+        .header-content{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+        .logo-section{display:flex;align-items:center;gap:12px}
+        .logo-img{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,#0b0b0b,#050505);display:flex;align-items:center;justify-content:center}
+        .logo-text{font-weight:700;font-size:20px;letter-spacing:0.2px}
+        .nav{display:flex;gap:18px}
+        .nav-link{color:var(--muted);text-decoration:none}
+        .mobile-menu{display:none}
+
+        /* Hero */
+        .hero{padding:72px 0;position:relative}
+        .hero-bg{position:absolute;inset:0;opacity:0.06;pointer-events:none}
+        .hero-content{padding:40px 0}
+        .hero-title{font-size:40px;margin:0 0 12px}
+        .hero-highlight{color:var(--accent);display:block;font-weight:700}
+        .hero-description{color:var(--muted);max-width:780px}
+        .hero-btn{margin-top:18px;background:transparent;border:1px solid rgba(255,255,255,0.06);padding:10px 16px;border-radius:10px;color:#fff;cursor:pointer}
+
+        /* Cards */
+        .section-header{margin-bottom:18px}
+        .section-title{font-size:22px;margin:0}
+        .section-description{color:var(--muted);margin:6px 0 0}
+        .cheats-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:18px}
+        .cheat-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:16px;border-radius:var(--radius);border:1px solid rgba(255,255,255,0.03)}
+        .card-header{display:flex;flex-direction:column;gap:8px}
+        .card-title{margin:0;font-size:18px}
+        .status-badge{font-size:12px;padding:6px 8px;border-radius:8px}
+        .available{background:rgba(58,167,106,0.12);color:var(--accent)}
+        .updated{background:rgba(255,255,255,0.03);color:var(--muted)}
+        .feature-list{margin:12px 0 14px;padding-left:18px;color:var(--muted)}
+        .card-footer{display:flex;justify-content:flex-end}
+        .download-btn{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:8px 12px;border-radius:10px;color:#fff;cursor:pointer}
+
+        /* Footer */
+        .footer{border-top:1px solid rgba(255,255,255,0.03);padding:24px 0;margin-top:36px}
+        .footer-content{display:flex;justify-content:space-between;align-items:center}
+        .footer-text{color:var(--muted);font-size:13px}
+
+        /* Small screens */
+        @media (max-width:880px){
+            .cheats-grid{grid-template-columns:1fr}
+            .nav{display:none}
+            .mobile-menu{display:block;background:transparent;border:0;color:var(--muted);font-size:20px}
+        }
+
+        .logo-hint{font-size:13px;color:var(--muted)}
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <!-- Replace avatar.webp with your dark logo file -->
+                    <div class="logo-img"><img src="avatar.png" alt="Reality Software" style="width:30px;height:30px;object-fit:contain"/></div>
+                    <h1 class="logo-text">Reality Software</h1>
+                </div>
+                <nav class="nav">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#tools" class="nav-link">Tools</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </nav>
+                <button class="mobile-menu">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2 class="hero-title">Next-level tools for serious users<span class="hero-highlight">Reality Software</span></h2>
+                <p class="hero-description">Clean, focused, and private tools built for reliability. Below are the public loaders and engines. To use your own logo replace <code>logo.png</code> and <code>logo-w.png</code> in the site folder.</p>
+                <button class="hero-btn" onclick="document.getElementById('tools').scrollIntoView({behavior:'smooth'})">Explore Tools</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools / Loaders section -->
+    <section id="tools" style="padding:18px 0">
+        <div class="container">
+            <div class="section-header">
+                <h3 class="section-title">Public loaders & tools</h3>
+                <p class="section-description">Select and download the tool you need. Replace the example links below with your real hosting links (Mega / CDN / Discord attachments).</p>
+            </div>
+
+            <div class="cheats-grid">
+                <!-- Reality Loader -->
+                <div class="cheat-card">
+                    <div class="card-header">
+                        <h4 class="card-title">Reality Loader</h4>
+                        <span style="font-size:12px;color:#3aa76a;font-weight:600">Made by oussaminho</span>
+                        <p class="card-description" style="color:var(--muted);margin:6px 0 0">A lightweight loader that supports multiple platforms and easy installation.</p>
+                    </div>
+                    <div style="margin-top:10px;border-radius:10px;overflow:hidden;background:var(--card);height:150px;display:flex;align-items:center;justify-content:center">
+                        <img src="logo.png" alt="Reality Loader" style="height:100%;object-fit:contain"/>
+                    </div>
+                    <ul class="feature-list">
+                        <li>Fast injection system</li>
+                        <li>Clean UI</li>
+                        <li>Auto-update system</li>
+                        <li><span class="status-badge updated">Status: Stable</span></li>
+                    </ul>
+                    <div class="card-footer">
+                        <button class="download-btn" onclick="window.open('https://discord.gg/stJ2jxZM8x','_blank')">Download</button>
+                    </div>
+                </div>
+
+                <!-- Reality Engine Basic -->
+                <div class="cheat-card">
+                    <div class="card-header">
+                        <h4 class="card-title">Reality Engine Basic</h4>
+                        <span class="status-badge updated">SOON</span>
+                        <p class="card-description" style="color:var(--muted);margin:6px 0 0">The next-generation engine for script execution and debugging.</p>
+                    </div>
+                    <div style="margin-top:10px;border-radius:10px;overflow:hidden;background:var(--card);height:150px;display:flex;align-items:center;justify-content:center">
+                        <img src="logo.png" alt="Reality Engine Basic" style="height:100%;object-fit:contain"/>
+                    </div>
+                    <ul class="feature-list">
+                        <li>Advanced Lua Executor</li>
+                        <li>Built‑in Dumper</li>
+                        <li>Resource Manager</li>
+                        <li><span class="status-badge updated">Release: Coming Soon</span></li>
+                    </ul>
+                    <div class="card-footer">
+                        <button class="download-btn" disabled style="opacity:0.4;cursor:not-allowed">Not Released</button>
+                    </div>
+                </div>
+            </div>
+                        <span style="font-size:12px;color:#3aa76a;font-weight:600">Made by oussaminho</span>
+                        <p class="card-description" style="color:var(--muted);margin:6px 0 0">A lightweight loader that supports multiple platforms and easy installation.</p>
+                    </div>
+                    <div style="margin-top:10px;border-radius:10px;overflow:hidden;background:var(--card);height:120px;display:flex;align-items:center;justify-content:center">
+                        <div style="color:var(--muted)">Preview image placeholder</div>
+                    </div>
+                    <ul class="feature-list">
+                        <li>Platforms: MTA:SA, FiveM, CS2</li>
+                        <li>Simple UI & fast load</li>
+                        <li>Free / public</li>
+                        <li><span class="status-badge updated">License: Free</span></li>
+                    </ul>
+                    <div class="card-footer">
+                        <button class="download-btn" onclick="window.open('https://mega.nz/file/EXAMPLE#REPLACE_WITH_KEY','_blank')">Download</button>
+                    </div>
+                </div>
+            </div>
+                        <p class="card-description" style="color:var(--muted);margin:6px 0 0">A lightweight loader that supports multiple platforms and easy installation. Use responsibly.</p>
+                    </div>
+                    <div style="margin-top:10px;border-radius:10px;overflow:hidden;background:var(--card);height:120px;display:flex;align-items:center;justify-content:center">
+                        <div style="color:var(--muted)">Preview image placeholder</div>
+                    </div>
+                    <ul class="feature-list">
+                        <li>Platforms: MTA:SA, FiveM, CS2</li>
+                        <li>Simple UI &amp; fast load</li>
+                        <li>Free / public</li>
+                        <li><span class="status-badge updated">License: Free</span></li>
+                    </ul>
+                    <div class="card-footer">
+                        <!-- Example download links: replace them with your actual files -->
+                        <button class="download-btn" onclick="window.open('https://mega.nz/file/EXAMPLE#REPLACE_WITH_KEY','_blank')">Download (Mega)</button>
+                    </div>
+                </div>
+
+                <!-- Reality Engine Basic card -->
+                <div class="cheat-card">
+                    <div class="card-header">
+                        <div style="display:flex;justify-content:space-between;align-items:center">
+                            <h4 class="card-title">Reality Engine Basic</h4>
+                            <span class="status-badge updated">Legacy</span>
+                        </div>
+                        <p class="card-description" style="color:var(--muted);margin:6px 0 0">A minimal Lua engine with execution and basic protections. Keep it updated for best results.</p>
+                    </div>
+                    <div style="margin-top:10px;border-radius:10px;overflow:hidden;background:var(--card);height:120px;display:flex;align-items:center;justify-content:center">
+                        <div class="logo-hint">Engine preview placeholder</div>
+                    </div>
+                    <ul class="feature-list">
+                        <li>Lua executor</li>
+                        <li>Script hub</li>
+                        <li>Simple dumper</li>
+                        <li><span class="status-badge updated">Password: demo</span></li>
+                    </ul>
+                    <div class="card-footer">
+                        <!-- Alternate hosting examples: CDN or Discord attachment -->
+                        <button class="download-btn" onclick="window.open('https://cdn.example.com/reality-engine-basic.zip','_blank')">Download (CDN)</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Extra: direct Discord raw link example (replace with your actual attachment link) -->
+            <div style="margin-top:18px;display:flex;gap:12px;flex-wrap:wrap">
+                <div style="padding:12px;border-radius:10px;background:var(--card);border:1px solid rgba(255,255,255,0.02)">
+                    <div style="font-weight:700">Discord attachment (example)</div>
+                    <div style="color:var(--muted);font-size:13px;margin-top:6px">Use this if you host files in a Discord channel and want a direct download link.</div>
+                    <div style="margin-top:8px">
+                        <button class="download-btn" onclick="window.open('https://cdn.discordapp.com/attachments/CHANNEL_ID/FILE_ID/reality-loader.zip','_blank')">Download (Discord)</button>
+                    </div>
+                </div>
+
+                <div style="padding:12px;border-radius:10px;background:var(--glass);border:1px solid rgba(255,255,255,0.02);min-width:280px">
+                    <div style="font-weight:700">Notes</div>
+                    <ul style="color:var(--muted);margin-top:6px">
+                        <li>Replace <code>logo.png</code> (dark header) and <code>logo-w.png</code> (footer white) files with your logo images.</li>
+                        <li>Change the example links above to your real Mega / CDN / Discord URLs before publishing.</li>
+                        <li>All references to <strong>Owl</strong> and <strong>Ahriman</strong> have been removed and replaced with <strong>Reality Software</strong> / <strong>Reality Loader</strong>.</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer with logo placeholder (the user said they will add logo here) -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div style="display:flex;align-items:center;gap:12px">
+                    <div class="logo-img"><img src="logo-w.png" alt="Reality Software" style="width:30px;height:30px;object-fit:contain"/></div>
+                    <div>
+                        <div style="font-weight:700">Reality Software</div>
+                        <div class="logo-hint">Replace <code>logo-w.png</code> (white) and <code>logo.png</code> (dark) with your files</div>
+                    </div>
+                </div>
+                <div class="footer-text">© 2023-2025 Reality Software — All rights reserved<br><span style='font-size:14px;color:#3aa76a;font-weight:700'>Website made by oussaminho</span></div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Small JS helpers (smooth nav + mobile toggle)
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', (e)=>{e.preventDefault();document.getElementById(link.getAttribute('href').substring(1)).scrollIntoView({behavior:'smooth'})})
+        })
+
+        document.querySelector('.mobile-menu')?.addEventListener('click', ()=>{
+            const nav = document.querySelector('.nav');
+            if(!nav) return; nav.style.display = nav.style.display === 'flex' ? 'none' : 'flex';
+        })
+
+        // Helper: quick replace of example links in the DOM (for convenience when testing)
+        function setDownloads({mega,cdn,discord}){
+            try{document.querySelectorAll('.download-btn')[0].onclick = ()=> window.open(mega,'_blank');}catch(e){}
+            try{document.querySelectorAll('.download-btn')[1].onclick = ()=> window.open(cdn,'_blank');}catch(e){}
+            try{document.querySelectorAll('.download-btn')[2].onclick = ()=> window.open(discord,'_blank');}catch(e){}
+        }
+        // Example: setDownloads({mega:'https://mega.nz/file/EXAMPLE#KEY',cdn:'https://cdn.example.com/file.zip',discord:'https://cdn.discordapp.com/attachments/.../file.zip'})
+    </script>
+</body>
+</html>
